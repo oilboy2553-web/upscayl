@@ -1,8 +1,8 @@
 {
   "name": "upscayl",
   "private": true,
-  "version": "2.15.0",
-  "productName": "Upscayl",
+  "version": "1.0.0-beta.1",
+  "productName": "Upscale VIP Paifreelance",
   "author": {
     "name": "Nayam Amarshe",
     "email": "nayam.emikx@aleeas.com",
@@ -23,7 +23,7 @@
   ],
   "email": "nayam.emikx@aleeas.com",
   "license": "AGPL-3.0",
-  "description": "Upscayl - Free and Open Source AI Image Upscaler",
+  "description": "Upscale VIP Paifreelance - AI Image Upscaler based on Upscayl",
   "keywords": [
     "AI",
     "Upscaler",
@@ -71,9 +71,9 @@
     "validate-schema": "node scripts/validate-schema.js"
   },
   "build": {
-    "productName": "Upscayl",
-    "appId": "org.upscayl.Upscayl",
-    "artifactName": "${name}-${version}-${os}.${ext}",
+    "productName": "Upscale VIP Paifreelance",
+    "appId": "com.paifreelance.upscalevip",
+    "artifactName": "${productName}-${version}-${os}.${ext}",
     "afterSign": "./notarize.js",
     "asar": true,
     "asarUnpack": [
@@ -180,7 +180,7 @@
       "icon": "resources/icons/"
     },
     "win": {
-      "publisherName": "Upscayl Team",
+      "publisherName": "Paifreelance",
       "target": [
         "nsis",
         "zip"

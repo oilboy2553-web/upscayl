@@ -10,6 +10,7 @@ import { autoUpdater } from "electron-updater";
 let mainWindow: BrowserWindow | undefined;
 
 const createMainWindow = () => {
+  app.setName("Upscale VIP Paifreelance");
   console.log("📂 DIRNAME", __dirname);
   console.log("🚃 App Path: ", app.getAppPath());
 
@@ -20,7 +21,8 @@ const createMainWindow = () => {
     minHeight: 500,
     minWidth: 600,
     show: false,
-    backgroundColor: "#171717",
+    backgroundColor: "#07101F",
+    title: "Upscale VIP Paifreelance",
     webPreferences: {
       nodeIntegration: true,
       nodeIntegrationInWorker: true,
@@ -70,12 +72,8 @@ const createMainWindow = () => {
   }
 
   mainWindow.webContents.send(ELECTRON_COMMANDS.OS, getPlatform());
-
   mainWindow.setMenuBarVisibility(false);
 };
 
-const getMainWindow = () => {
-  return mainWindow;
-};
-
+const getMainWindow = () => mainWindow;
 export { createMainWindow, getMainWindow };
